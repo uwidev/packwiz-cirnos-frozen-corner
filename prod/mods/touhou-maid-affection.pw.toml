@@ -1,0 +1,8 @@
+name = "Touhou Maid: Affection"
+filename = "touhou-maid-affection-1.7.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u2V1XW0t/versions/qYxCGtSs/touhou-maid-affection-1.7.5.3.jar"
+hash-format = "sha512"
+hash = "992f30f529cd63b44a2ca59e854d94a96909777607431a3410cd09e5efc5826d80d7890168d52b3dce7d32c9397eaa0c693769ea344681347dd329d8372661cb"

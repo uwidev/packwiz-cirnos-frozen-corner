@@ -1,0 +1,8 @@
+name = "TouhouLittleMaid-Self-Talk"
+filename = "tlm-self-talk-1.4.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cyM2pDdE/versions/XHwzejyX/tlm-self-talk-1.4.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "7e03c7c59d8e19e882721a4d31b681447af10bd5de9c613bcb242ea98712737255bfb7c31aafba240547809758096183fc722272374c1f9864a60d61421728fc"

@@ -1,0 +1,8 @@
+name = "Stamina For Tweakers"
+filename = "staminafortweakers-neoforge-1.21.1-1.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AejtfAlC/versions/D3Pvn5LX/staminafortweakers-neoforge-1.21.1-1.12.jar"
+hash-format = "sha512"
+hash = "71e84b64a218ac179f0813bb486f6f722ff2b8bd06e53dcb8f6fa4abdf8e2a525efe7c1ee9400671bfc4ffe3d79b0a602860cc735f7dae61ca96abdc7d485184"

@@ -1,0 +1,6 @@
+# Shipped so the client agrees with the server: waystone travel is free.
+# The selection screen greys out a destination when the client config says the
+# XP cost is unaffordable, so this value has to match the server's setting or
+# far stones stay unclickable even though the jump costs nothing.
+[teleports]
+	enableCosts = false

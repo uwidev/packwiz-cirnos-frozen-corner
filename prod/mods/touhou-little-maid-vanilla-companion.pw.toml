@@ -1,0 +1,8 @@
+name = "Touhou Little Maid - Vanilla Companion"
+filename = "touhou_little_maid_vanilla_companion-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/joY4swhq/versions/AJKrtfAH/touhou_little_maid_vanilla_companion-1.1.0.jar"
+hash-format = "sha512"
+hash = "60249c4843c21192f3e597005860564849059341008b267f3cd8f66091cce9ad2e463246c3128964e73f6db9bc40e6afb17c222fee97f8330b087ab582e4a5ae"

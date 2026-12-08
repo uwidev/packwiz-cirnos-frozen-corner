@@ -1,0 +1,8 @@
+name = "Syrup Library"
+filename = "syrup_library-0.6.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9tBNzmjo/versions/Y97z6CR9/syrup_library-0.6.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "a09319ccf9083b9551be6f5c1e0d4682039288eac3dd29f63718a8ed451844a0a16568166435009384b19d009c1c46cc7c60cd175dfc09cd66c35f5e5d5ab1a4"
