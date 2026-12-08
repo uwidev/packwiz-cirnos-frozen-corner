@@ -29,10 +29,13 @@ off until each player turns them on.
 
 ## Updating the channel
 
-From the game repository, build the current released client set into the
-`prod/` folder of a clone of this repository, then commit and push:
+From the game repository, cut the release first, then publish it:
 
-    python3 tools/build_packwiz.py --out <clone>/prod
+    cfc packwiz publish
+
+That builds `prod/`, checks it against the released mrpack, and pushes. The
+manual equivalent is `python3 tools/build_packwiz.py --out <clone>/prod`,
+then commit and push `prod/`.
 
 GitHub Pages serves the new tree on the next deployment; clients pick it up on
 their next launch.
