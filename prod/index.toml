@@ -269,6 +269,11 @@ hash = "be4d4e3e8e20342c54371dad5c6161a9f33b9c27272637d023054c40f44e63f1"
 metafile = true
 
 [[files]]
+file = "mods/more-mobgriefing-options.pw.toml"
+hash = "4c9f75b4ba87403e578670d08505f338c7a0ed508f9895778e834d2bded158b5"
+metafile = true
+
+[[files]]
 file = "mods/mowzies-mobs.pw.toml"
 hash = "28abcfa0a270af7683d1513d714b556510045c4f1dc046a5a3e1f7fbba19df32"
 metafile = true
@@ -281,6 +286,11 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "e29051c107db16f701ea9e5b6123397a9931d37d17a03cf6f4fe938eb36b8b8c"
+metafile = true
+
+[[files]]
+file = "mods/partialhearts.pw.toml"
+hash = "8fe62fc2e83076f96bc6d4e75066b8099c5c71a9a1e1ee19f0b60c99574d9ae3"
 metafile = true
 
 [[files]]
@@ -406,6 +416,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1266f84b37270e41c07114a6a698a9482342c0a43fd23ca3d1e32b3d823a2f1d"
+metafile = true
+
+[[files]]
+file = "mods/wildex-bestiary.pw.toml"
+hash = "8ae93db08c64b92a9b1662327d9b4f38f2baf116e301c2cfe68550ac54a7ccb7"
 metafile = true
 
 [[files]]

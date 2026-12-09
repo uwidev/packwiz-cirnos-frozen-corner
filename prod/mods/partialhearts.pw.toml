@@ -1,0 +1,8 @@
+name = "PartialHearts"
+filename = "partialhearts-neoforge-1.1.0-1.21.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yCDCIq0C/versions/NaOcRQvT/partialhearts-neoforge-1.1.0-1.21.jar"
+hash-format = "sha512"
+hash = "3d389a82906b61ea8777310ba918813cf6c8ed0c095cc9080b8d728dfdbbc1e3b4a7f2182569c666a3666ca7626982f9e16bd26e4086d542db29850e7da55873"
