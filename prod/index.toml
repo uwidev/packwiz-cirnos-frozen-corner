@@ -245,7 +245,7 @@ metafile = true
 
 [[files]]
 file = "mods/locatorbarlocal-0.1.0.jar"
-hash = "1a0dc6ba2cf41155414ad39068ad2058df21b735e3a210d7247221b2a42fede7"
+hash = "db68cb2476956d19b50f0844383b4cf85632e56a5143412b618b06dee278dd18"
 
 [[files]]
 file = "mods/lootr.pw.toml"
