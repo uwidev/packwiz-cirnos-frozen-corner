@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/chunkloaders-common.toml"
+hash = "e5549ed4f6b8bca643ced072057e7b1c557efcd226488dc0c10948cfd1d1f715"
+
+[[files]]
 file = "config/mowziesmobs-common.toml"
 hash = "e8e3ad428b453d815690ae996568de343c87e5e90f87d3cea547727039241ead"
 
@@ -59,6 +63,10 @@ hash = "4f26f796a2314617788db62e445b93a1abbefb4a7153324f21a77944e085284e"
 metafile = true
 
 [[files]]
+file = "mods/bosslairsclient-0.1.0.jar"
+hash = "da37cc26a1f48fc11cb7c2aa4d37da257c5cb2d7c4063eb6a030d2bdcb962f6e"
+
+[[files]]
 file = "mods/bountiful.pw.toml"
 hash = "d96ae91882112146ae3447669a777b3e99634f96c8ecdf491d11c775c3bdacc2"
 metafile = true
@@ -66,6 +74,11 @@ metafile = true
 [[files]]
 file = "mods/chipped.pw.toml"
 hash = "36e9334fcfd4345e1bcda00c327d1987357225cada4216a290f45fd8f908b380"
+metafile = true
+
+[[files]]
+file = "mods/chunk-loaders.pw.toml"
+hash = "b6da9de2d1dd732cb569f421a00e80bb2e30a8b828bce8b32ac98c9331aaceea"
 metafile = true
 
 [[files]]
@@ -162,6 +175,10 @@ metafile = true
 file = "mods/glitchcore.pw.toml"
 hash = "79adbb4965e1fc458cd67d998372a4269b0c437d2628a0e806d3945c395e2d19"
 metafile = true
+
+[[files]]
+file = "mods/gravetools-0.1.0.jar"
+hash = "f6f532b8e67fe93d3ddcd5b2f54415cde812f1b8b679517502861c82058b4df3"
 
 [[files]]
 file = "mods/handcrafted.pw.toml"
@@ -365,6 +382,16 @@ metafile = true
 [[files]]
 file = "mods/stamina-for-tweakers.pw.toml"
 hash = "6de1362d17c2c2843e2110842c7f56d1ebf8c675e345afd15930e4aa2107ac8e"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "89f0a9e0ac9b99145e8cddd11abae42655ddd723cd193f436feb20a8ae1e2178"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "9b1c715c7c71290f1af43f6c25cbb1f18947be93cca1cec49229e69b982269f9"
 metafile = true
 
 [[files]]
