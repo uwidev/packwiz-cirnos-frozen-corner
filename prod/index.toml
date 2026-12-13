@@ -465,6 +465,11 @@ hash = "2e1e62973a9f43ecbae1926be6e1b8ea55d8aca4e7180911448458b2a85ded14"
 metafile = true
 
 [[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "b2e34900f2d79ea44a2317faddb03dcd00f42506ed8c29b5bc963c37a5eebcdb"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "47a4c3e0d24d08ec0a1e883abcfe1f69a93d17432247e83db69618c0a1cfe4e9"
 metafile = true
