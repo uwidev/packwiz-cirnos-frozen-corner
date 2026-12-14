@@ -211,6 +211,10 @@ hash = "b456f3987b40676bf47e725ba63115135e6dca300180d99efeae9810e8fbbfe3"
 metafile = true
 
 [[files]]
+file = "mods/itemshareclient-0.1.0.jar"
+hash = "ff5700083585c344603608768be4382f3714016e302ea4e667b2d0f98cd28597"
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "a9be8bdb2039e4fdecf27da91acb20e2134ec8708ada63d15f5d9f444aa102fd"
 metafile = true
