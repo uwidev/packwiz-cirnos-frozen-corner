@@ -1,0 +1,8 @@
+name = "Bigger End Cities"
+filename = "biggerendcities-2.0.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yUMvSMaH/versions/BwgZeafY/biggerendcities-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "3b8679336c1972d6ee6a7800b302f634d55720f976c3979212e0792979fdbefee22d25543bcb7294fe3304979842c8baaf1b3d2e52e9bddc26e5cacd48b24838"

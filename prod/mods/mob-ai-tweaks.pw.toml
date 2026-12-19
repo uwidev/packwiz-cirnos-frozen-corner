@@ -1,0 +1,8 @@
+name = "Mob AI Tweaks"
+filename = "mob-ai-tweaks-1.11.7-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/egIM2bKK/versions/cWgkAjoK/mob-ai-tweaks-1.11.7-1.21.1.jar"
+hash-format = "sha512"
+hash = "6ffd8764f135b618da6d420e3b87dc27a6079d617404679f16823ab916aafc8a98d1b35065f296cbbadb4a467028718514b423b2c6a11a7be8c96c7ebb260991"

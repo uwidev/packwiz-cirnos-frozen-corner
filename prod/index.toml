@@ -6,7 +6,7 @@ hash = "e5549ed4f6b8bca643ced072057e7b1c557efcd226488dc0c10948cfd1d1f715"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
-hash = "e8e3ad428b453d815690ae996568de343c87e5e90f87d3cea547727039241ead"
+hash = "6e54a95e73d48cfb6b663a9eb23dc8c7aef3dfa61cc12411ece188ef9e783da0"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -53,6 +53,11 @@ hash = "26a0338aa5004b3b9cd7b91f4ebddc62fc49bb96b443ea2978e141b1e7dad1f6"
 metafile = true
 
 [[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "1df3b6d7736d3af9e0493f0398bb0bab08c93289d44dc98c98840bd66d2309ec"
+metafile = true
+
+[[files]]
 file = "mods/beautify.pw.toml"
 hash = "39e4a4658f06e37669ed8fdac5e05dddbe0c0ff99c22281a2c71462cfd34cb03"
 metafile = true
@@ -63,12 +68,27 @@ hash = "4f26f796a2314617788db62e445b93a1abbefb4a7153324f21a77944e085284e"
 metafile = true
 
 [[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "1b8b1f90b768dd250707def1d663232de9766662b451c611438352138866e64e"
+metafile = true
+
+[[files]]
+file = "mods/bigger-end-cities.pw.toml"
+hash = "89983851951ea0737b8c3331d5ad0d6fd2daae72b1213fcb0d127ff1c6e6f2c2"
+metafile = true
+
+[[files]]
 file = "mods/bosslairsclient-0.1.0.jar"
 hash = "da37cc26a1f48fc11cb7c2aa4d37da257c5cb2d7c4063eb6a030d2bdcb962f6e"
 
 [[files]]
 file = "mods/bountiful.pw.toml"
 hash = "d96ae91882112146ae3447669a777b3e99634f96c8ecdf491d11c775c3bdacc2"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "735b0668442e6bcbafdb5313b24ccb5b26b5fe00adf292e5256493db426533d4"
 metafile = true
 
 [[files]]
@@ -99,6 +119,11 @@ metafile = true
 [[files]]
 file = "mods/comforts.pw.toml"
 hash = "7efefc413be6e07feec7fa16329646c354865c82e8db84bec3477518631c9941"
+metafile = true
+
+[[files]]
+file = "mods/connector.pw.toml"
+hash = "8477cb855a472bffbc615f611fab376d3536c740b187ce43ada3f3b481f959b6"
 metafile = true
 
 [[files]]
@@ -154,6 +179,15 @@ metafile = true
 [[files]]
 file = "mods/first-person-model.pw.toml"
 hash = "77c381ff95b99f4f915b92da2ff7c664985489998cf544dd9b35993d08d4f613"
+metafile = true
+
+[[files]]
+file = "mods/flatxpdisplay-0.1.0.jar"
+hash = "7cf116dfc721a939d45d945a6912e3b9567e6860626f8af27b89cdb66d0527fe"
+
+[[files]]
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "d5d30dfff4243d115e82751980c43e9e3f56e1f5c664b02f7d47710f2acf1a3d"
 metafile = true
 
 [[files]]
@@ -279,8 +313,17 @@ hash = "6f934ce36b981e7da818a88756f74868b3133a36bb0982e09fe65972d33de107"
 metafile = true
 
 [[files]]
+file = "mods/maidoverlay-0.1.0.jar"
+hash = "b6bdfc35679f75c5ddf6c66e5897dc47d986264a18faa18d2dfbf9b9ef6881e5"
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f9469d123d540be617c170245212e6248b1f3011a52f67e1d6501f12d2bbc892"
+metafile = true
+
+[[files]]
+file = "mods/mob-ai-tweaks.pw.toml"
+hash = "8aecfbc5864afe1c300b38eda8a88e8c36836eab613dda617ec367063cc8dc23"
 metafile = true
 
 [[files]]
@@ -337,6 +380,10 @@ metafile = true
 file = "mods/quark.pw.toml"
 hash = "44e451a6a6dcfb49f278bc21eec9e6b12820b32bbe1d9ba7dd62bd4d35b179c5"
 metafile = true
+
+[[files]]
+file = "mods/raidbossesclient-0.1.0.jar"
+hash = "382a848ca92c61d34b49d54f4b4e5099a68ea127e541d29a1abedcfeed6c3302"
 
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
@@ -466,6 +513,16 @@ metafile = true
 [[files]]
 file = "mods/winter-overhaul.pw.toml"
 hash = "2e1e62973a9f43ecbae1926be6e1b8ea55d8aca4e7180911448458b2a85ded14"
+metafile = true
+
+[[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "891f49bd87772d460234a6a4843ebdd9a400c894a29430199f193f8b5430c987"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "39b117511004d7db6053451294a902eed624bdd2cb18a6c40faf6aa43506b7fa"
 metafile = true
 
 [[files]]
