@@ -79,7 +79,7 @@ metafile = true
 
 [[files]]
 file = "mods/bosslairsclient-0.1.0.jar"
-hash = "da37cc26a1f48fc11cb7c2aa4d37da257c5cb2d7c4063eb6a030d2bdcb962f6e"
+hash = "4f50461d6e6bdacdad534ac89f4cb5183d8def80f4ad12bc0271aa56ba8d2764"
 
 [[files]]
 file = "mods/bountiful.pw.toml"
@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/gravetools-0.1.0.jar"
-hash = "f6f532b8e67fe93d3ddcd5b2f54415cde812f1b8b679517502861c82058b4df3"
+hash = "a253e567cd9e3543b58565c7aa198825482ba24f42d01ad5dece88eef233a5c5"
 
 [[files]]
 file = "mods/handcrafted.pw.toml"
@@ -314,7 +314,7 @@ metafile = true
 
 [[files]]
 file = "mods/maidoverlay-0.1.0.jar"
-hash = "b6bdfc35679f75c5ddf6c66e5897dc47d986264a18faa18d2dfbf9b9ef6881e5"
+hash = "cc8d5ce85cdd0f142792def4f68619793f4e4a5696648cd3f5ec2216cb5e6241"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
