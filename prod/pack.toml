@@ -1,12 +1,12 @@
 name = "Cirno's Frozen Corner"
 author = "uwidev"
-version = "1.5.4"
+version = "1.5.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3e0b1562ff013c278ae84ee8b57e5844ab4b7b02e007dec24adcddc9734eb10d"
+hash = "4a613171a9b588d76e95857441311f3c83401a2661c398bf17f27c82d955d62d"
 
 [versions]
 minecraft = "1.21.1"
