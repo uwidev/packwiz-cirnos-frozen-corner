@@ -372,6 +372,11 @@ hash = "d7839aee4d314e7d03a0fb8359556f989582834f667b88f56822c558761fb22a"
 metafile = true
 
 [[files]]
+file = "mods/phonon.pw.toml"
+hash = "445f115889d210d538ae1daee68a1ef4605118f6da14a1f474f22ff50899c054"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "85e6b07772294c8d58108af077318a3cfd553685a7513d4838985622511262b6"
 metafile = true
