@@ -314,7 +314,7 @@ metafile = true
 
 [[files]]
 file = "mods/maidoverlay-0.1.0.jar"
-hash = "cc8d5ce85cdd0f142792def4f68619793f4e4a5696648cd3f5ec2216cb5e6241"
+hash = "bc87aa8a461733e7b2c02a991e798cb18e0801b66357bc3b45754a8d7b8274fe"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
@@ -378,7 +378,7 @@ metafile = true
 
 [[files]]
 file = "mods/phonondiscs-0.1.0.jar"
-hash = "064467d2d00c8e1f360a6a6962315dd369defdbdf03d7f49cf64b4980cd1e916"
+hash = "c1289faec1a3b7549f2575c35be670cd010b15965e5baa82f671dc3c71e0c11c"
 
 [[files]]
 file = "mods/playeranimator.pw.toml"
