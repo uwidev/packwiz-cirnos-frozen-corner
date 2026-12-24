@@ -378,7 +378,7 @@ metafile = true
 
 [[files]]
 file = "mods/phonondiscs-0.1.0.jar"
-hash = "c1289faec1a3b7549f2575c35be670cd010b15965e5baa82f671dc3c71e0c11c"
+hash = "beb34c965293eac96a1ccb081cc7cb45793377c5c8e21e369600ffbd00bccb63"
 
 [[files]]
 file = "mods/playeranimator.pw.toml"
